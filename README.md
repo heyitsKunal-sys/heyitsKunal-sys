@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Kunal Bhardwaj
+# 👋 Hey, I'm Kunal
 
 <h3 align="center">
   🚀 Full Stack Developer | AI/ML | Problem Solver
